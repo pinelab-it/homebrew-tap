@@ -4,6 +4,11 @@ class Pcleaner < Formula
   version "0.1.0"
   license "GPL-3.0-or-later"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   depends_on :macos
 
   if Hardware::CPU.arm?
