@@ -6,12 +6,10 @@ class Pcleaner < Formula
 
   depends_on :macos
 
-  on_arm do
+  if Hardware::CPU.arm?
     url "https://github.com/pinelab-it/pcleaner/releases/download/v0.1.0/pcleaner-v0.1.0-aarch64-apple-darwin.tar.gz"
     sha256 "08e0d0c3e1a6d3aff6811ffbf03a74450a97eabe671bd58225d15db26b7dcb69"
-  end
-
-  on_intel do
+  else
     url "https://github.com/pinelab-it/pcleaner/releases/download/v0.1.0/pcleaner-v0.1.0-x86_64-apple-darwin.tar.gz"
     sha256 "6b55c2699f0132e5eb51d63ced8b0e71fe12582f17995f99d93a8fac3d7baae0"
   end
