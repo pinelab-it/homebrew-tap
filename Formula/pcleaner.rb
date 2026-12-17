@@ -1,7 +1,7 @@
 class Pcleaner < Formula
   desc "See and clean what developer tools, AI models and apps leave on your Mac"
   homepage "https://github.com/pinelab-it/pcleaner"
-  version "0.1.0"
+  version "0.2.0"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -12,11 +12,11 @@ class Pcleaner < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/pinelab-it/pcleaner/releases/download/v0.1.0/pcleaner-v0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "08e0d0c3e1a6d3aff6811ffbf03a74450a97eabe671bd58225d15db26b7dcb69"
+    url "https://github.com/pinelab-it/pcleaner/releases/download/v0.2.0/pcleaner-v0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "6031fb772c76b7107e74267797a6783b66dc6859011c0e2c196216f71a08bac7"
   else
-    url "https://github.com/pinelab-it/pcleaner/releases/download/v0.1.0/pcleaner-v0.1.0-x86_64-apple-darwin.tar.gz"
-    sha256 "6b55c2699f0132e5eb51d63ced8b0e71fe12582f17995f99d93a8fac3d7baae0"
+    url "https://github.com/pinelab-it/pcleaner/releases/download/v0.2.0/pcleaner-v0.2.0-x86_64-apple-darwin.tar.gz"
+    sha256 "040c28fa3863a612265bdde05d3dc52271333673f16d5022f2d9ebc033945b9a"
   end
 
   def install
